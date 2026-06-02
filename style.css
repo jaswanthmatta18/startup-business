@@ -1,0 +1,164 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background:#0f172a;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+.custom-nav{
+    background:rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+}
+
+/* HERO */
+
+.hero-img{
+    height:100vh;
+    object-fit:cover;
+    filter:brightness(45%);
+}
+
+.custom-caption{
+    bottom:30%;
+}
+
+.custom-caption h1{
+    font-size:4rem;
+    font-weight:700;
+}
+
+.custom-caption p{
+    font-size:1.2rem;
+    margin:20px 0;
+}
+
+/* SERVICES */
+
+.services-section{
+    background:#111827;
+}
+
+.section-title{
+    font-size:2.8rem;
+    font-weight:bold;
+}
+
+.service-card{
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.1);
+    backdrop-filter: blur(12px);
+    border-radius:20px;
+    padding:40px 25px;
+    text-align:center;
+    transition:0.4s;
+    height:100%;
+}
+
+.service-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.service-icon{
+    font-size:4rem;
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+/* STATS */
+
+.stats-section{
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+}
+
+.stat-box{
+    padding:30px;
+}
+
+.stat-box h1{
+    font-size:3rem;
+    font-weight:bold;
+}
+
+/* CONTACT */
+
+.contact-section{
+    background:#0f172a;
+}
+
+.contact-box{
+    background:rgba(255,255,255,0.05);
+    padding:40px;
+    border-radius:20px;
+    backdrop-filter: blur(10px);
+}
+
+.custom-input{
+    background:transparent;
+    border:1px solid rgba(255,255,255,0.2);
+    color:white;
+    padding:14px;
+}
+
+.custom-input::placeholder{
+    color:#cbd5e1;
+}
+
+.custom-input:focus{
+    background:transparent;
+    color:white;
+    box-shadow:none;
+    border-color:#38bdf8;
+}
+
+.submit-btn{
+    background:#38bdf8;
+    color:white;
+    padding:12px;
+    font-weight:bold;
+    border:none;
+}
+
+.submit-btn:hover{
+    background:#0ea5e9;
+}
+
+/* FOOTER */
+
+.footer{
+    background:black;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero-img{
+        height:80vh;
+    }
+
+    .custom-caption{
+        bottom:20%;
+    }
+
+    .custom-caption h1{
+        font-size:2rem;
+    }
+
+    .custom-caption p{
+        font-size:1rem;
+    }
+
+    .section-title{
+        font-size:2rem;
+    }
+
+}
